@@ -67,6 +67,23 @@
   }
 }
 
+
+
+:root {
+  --primary: #272742;
+  --primary-foreground: var(--color-zinc-50);
+
+  --destructive: #ED4B9E;
+  --destructive-foreground: var(--color-red-700);
+
+  --success: #46D5B3;
+  --success-foreground: var(--color-emerald-700);
+
+}
+
+
+
+
 :root {
   --radius: 0.625rem;
   --background: var(--color-white);
@@ -75,20 +92,17 @@
   --card-foreground: var(--color-zinc-900);
   --popover: var(--color-white);
   --popover-foreground: var(--color-zinc-900);
-  --primary: var(--color-zinc-800);
-  --primary-foreground: var(--color-zinc-50);
+  
   --secondary: --alpha(var(--color-black) / 4%);
   --secondary-foreground: var(--color-zinc-900);
   --muted: --alpha(var(--color-black) / 4%);
   --muted-foreground: var(--color-zinc-600);
   --accent: --alpha(var(--color-black) / 4%);
   --accent-foreground: var(--color-zinc-900);
-  --destructive: var(--color-red-500);
-  --destructive-foreground: var(--color-red-700);
+ 
   --info: var(--color-blue-500);
   --info-foreground: var(--color-blue-700);
-  --success: var(--color-emerald-500);
-  --success-foreground: var(--color-emerald-700);
+  
   --warning: var(--color-amber-500);
   --warning-foreground: var(--color-amber-700);
   --border: --alpha(var(--color-black) / 12%);
