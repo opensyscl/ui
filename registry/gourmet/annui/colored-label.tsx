@@ -38,7 +38,7 @@ const ColoredLabel = React.forwardRef<
       <Comp
         ref={ref}
         className={cn(
-          "rounded-md text-xs px-1.5 py-0.5 w-fit font-medium bg-[var(--bg-color)] text-[var(--text-color)] dark:bg-[var(--dark-bg-color)] dark:text-[var(--dark-text-color)]",
+          "rounded-md text-xs px-1.5 py-0.5 w-fit font-medium bg-(--bg-color) text-(--text-color) dark:bg-(--dark-bg-color) dark:text-(--dark-text-color)",
           className
         )}
         style={

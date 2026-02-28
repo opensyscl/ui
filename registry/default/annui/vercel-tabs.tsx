@@ -70,7 +70,7 @@ const TabsTrigger = React.forwardRef<
     >
       {hoverTab === props.value && (
         <motion.span
-          className="absolute top-[7px] left-0 right-0 h-8 rounded-md contain-strict bg-secondary -z-[1]"
+          className="absolute top-[7px] left-0 right-0 h-8 rounded-md contain-strict bg-secondary -z-1"
           transition={{ duration: 0.15 }}
           layoutId="vercel-tabs-hover"
         />

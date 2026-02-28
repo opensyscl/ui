@@ -298,4 +298,158 @@ export const examples: Registry = [
       },
     ],
   },
+  {
+    name: "alert-demo",
+    type: "registry:example",
+    registryDependencies: ["alert"],
+    files: [
+      {
+        path: "example/alert-demo.tsx",
+        type: "registry:example",
+      },
+    ],
+  },
+  {
+    name: "alert-destructive",
+    type: "registry:example",
+    registryDependencies: ["alert"],
+    files: [
+      {
+        path: "example/alert-destructive.tsx",
+        type: "registry:example",
+      },
+    ],
+  },
+  {
+    name: "alert-warning",
+    type: "registry:example",
+    registryDependencies: ["alert"],
+    files: [
+      {
+        path: "example/alert-warning.tsx",
+        type: "registry:example",
+      },
+    ],
+  },
+  {
+    name: "alert-success",
+    type: "registry:example",
+    registryDependencies: ["alert"],
+    files: [
+      {
+        path: "example/alert-success.tsx",
+        type: "registry:example",
+      },
+    ],
+  },
+  {
+    name: "alert-info",
+    type: "registry:example",
+    registryDependencies: ["alert"],
+    files: [
+      {
+        path: "example/alert-info.tsx",
+        type: "registry:example",
+      },
+    ],
+  },
+  {
+    name: "button-demo",
+    type: "registry:example",
+    registryDependencies: ["button"],
+    files: [
+      {
+        path: "example/button-demo.tsx",
+        type: "registry:example",
+      },
+    ],
+  },
+  {
+    name: "button-destructive",
+    type: "registry:example",
+    registryDependencies: ["button"],
+    files: [
+      {
+        path: "example/button-destructive.tsx",
+        type: "registry:example",
+      },
+    ],
+  },
+  {
+    name: "button-outline",
+    type: "registry:example",
+    registryDependencies: ["button"],
+    files: [
+      {
+        path: "example/button-outline.tsx",
+        type: "registry:example",
+      },
+    ],
+  },
+  {
+    name: "button-secondary",
+    type: "registry:example",
+    registryDependencies: ["button"],
+    files: [
+      {
+        path: "example/button-secondary.tsx",
+        type: "registry:example",
+      },
+    ],
+  },
+  {
+    name: "button-ghost",
+    type: "registry:example",
+    registryDependencies: ["button"],
+    files: [
+      {
+        path: "example/button-ghost.tsx",
+        type: "registry:example",
+      },
+    ],
+  },
+  {
+    name: "button-link",
+    type: "registry:example",
+    registryDependencies: ["button"],
+    files: [
+      {
+        path: "example/button-link.tsx",
+        type: "registry:example",
+      },
+    ],
+  },
+  {
+    name: "button-sizes",
+    type: "registry:example",
+    registryDependencies: ["button"],
+    files: [
+      {
+        path: "example/button-sizes.tsx",
+        type: "registry:example",
+      },
+    ],
+  },
+  {
+    name: "button-with-icon",
+    type: "registry:example",
+    registryDependencies: ["button"],
+    files: [
+      {
+        path: "example/button-with-icon.tsx",
+        type: "registry:example",
+      },
+    ],
+  },
+  {
+    name: "button-gourmet",
+    type: "registry:example",
+    registryDependencies: ["button"],
+    files: [
+      {
+        path: "example/button-gourmet.tsx",
+        type: "registry:example",
+      },
+    ],
+  },
 ]

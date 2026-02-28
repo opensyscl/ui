@@ -157,7 +157,7 @@ const SelectFilterList = React.forwardRef<
   React.ComponentPropsWithoutRef<"div">
 >(({ className, ...props }, ref) => {
   return (
-    <motion.div layout className="flex-shrink-0 w-fit mx-auto">
+    <motion.div layout className="shrink-0 w-fit mx-auto">
       <div
         ref={ref}
         className={cn(

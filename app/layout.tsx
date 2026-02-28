@@ -2,7 +2,6 @@ import "./global.css"
 
 import type { ReactNode } from "react"
 import { Metadata } from "next"
-import { RootProvider } from "fumadocs-ui/provider"
 
 import { fontMono, fontSans } from "@/lib/fonts"
 import { Toaster } from "@/components/ui/sonner"
@@ -63,7 +62,7 @@ export default function Layout({ children }: { children: ReactNode }) {
       suppressHydrationWarning
     >
       <body className="flex flex-col min-h-svh font-sans antialiased">
-        <RootProvider>{children}</RootProvider>
+        {children}
         <Toaster />
       </body>
     </html>

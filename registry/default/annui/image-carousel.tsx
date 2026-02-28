@@ -87,7 +87,7 @@ const ImageCarouselItem = React.forwardRef<
           {...props}
         >
           <motion.div
-            className="absolute inset-0 bg-black/40 z-[1]"
+            className="absolute inset-0 bg-black/40 z-1"
             initial={{ opacity: 0 }}
             animate={{ opacity: isActive ? 1 : 0 }}
             transition={transition}

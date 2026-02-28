@@ -41,7 +41,7 @@ export function CodeBlockWrapper({
         </CollapsibleContent>
         <div
           className={cn(
-            "absolute flex items-center justify-center bg-gradient-to-b from-background/10 to-background/50 p-2",
+            "absolute flex items-center justify-center bg-linear-to-b from-background/10 to-background/50 p-2",
             isOpened ? "inset-x-0 bottom-0 h-12" : "inset-0"
           )}
         >

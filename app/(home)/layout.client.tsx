@@ -40,7 +40,7 @@ const Header = () => {
 
   return (
     <motion.header
-      className="fixed top-0 left-0 right-0 z-50 w-full h-16 flex items-center max-w-screen-xl container mx-auto"
+      className="fixed top-0 left-0 right-0 z-50 w-full h-16 flex items-center max-w-(--breakpoint-xl) container mx-auto"
       initial={{ opacity: 0, y: -10 }}
       animate={{
         opacity: 1,

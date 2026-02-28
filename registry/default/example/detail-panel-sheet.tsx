@@ -141,7 +141,7 @@ function Panel() {
 
 function LinkIcon() {
   return (
-    <span className="flex items-center justify-center bg-primary/20 rounded-full p-[1px] group-hover:bg-primary/30 transition-colors duration-200">
+    <span className="flex items-center justify-center bg-primary/20 rounded-full p-px group-hover:bg-primary/30 transition-colors duration-200">
       <ArrowRight className="-rotate-45" />
     </span>
   )
@@ -149,7 +149,7 @@ function LinkIcon() {
 
 function EditIcon() {
   return (
-    <span className="flex items-center justify-center bg-primary/20 rounded-full p-[1px] group-hover:bg-primary/30 transition-colors duration-200">
+    <span className="flex items-center justify-center bg-primary/20 rounded-full p-px group-hover:bg-primary/30 transition-colors duration-200">
       <PencilIcon className="size-[9px]" />
     </span>
   )

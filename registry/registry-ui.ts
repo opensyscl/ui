@@ -2,6 +2,17 @@ import { Registry } from "@/registry/schema"
 
 export const ui: Registry = [
   {
+    name: "button",
+    type: "registry:ui",
+    dependencies: ["@radix-ui/react-slot", "class-variance-authority"],
+    files: [
+      {
+        path: "annui/button.tsx",
+        type: "registry:ui",
+      },
+    ],
+  },
+  {
     name: "focus-tabs",
     type: "registry:ui",
     dependencies: [
@@ -136,6 +147,17 @@ export const ui: Registry = [
     files: [
       {
         path: "annui/colored-label.tsx",
+        type: "registry:ui",
+      },
+    ],
+  },
+  {
+    name: "alert",
+    type: "registry:ui",
+    dependencies: ["lucide-react"],
+    files: [
+      {
+        path: "annui/alert.tsx",
         type: "registry:ui",
       },
     ],

@@ -129,7 +129,7 @@ const Feature = ({
       transition={{ duration: 0.5 }}
     >
       <motion.div
-        className="absolute inset-0 bg-gradient-to-r from-accent/20 to-accent/10 opacity-0 pointer-events-none"
+        className="absolute inset-0 bg-linear-to-r from-accent/20 to-accent/10 opacity-0 pointer-events-none"
         whileHover={{ opacity: 1 }}
         transition={{ duration: 0.3 }}
       />
@@ -153,7 +153,7 @@ const Feature = ({
       </motion.p>
 
       <motion.div
-        className="absolute -bottom-1 left-0 right-0 h-1 bg-gradient-to-r from-accent to-accent/50 pointer-events-none"
+        className="absolute -bottom-1 left-0 right-0 h-1 bg-linear-to-r from-accent to-accent/50 pointer-events-none"
         initial={{ scaleX: 0 }}
         whileHover={{ scaleX: 1 }}
         transition={{ duration: 0.3 }}
@@ -171,7 +171,7 @@ const BecomeSponsor = () => {
       transition={{ duration: 0.5 }}
     >
       <motion.div
-        className="absolute inset-0 bg-gradient-to-r from-accent/20 to-accent/10 opacity-0 pointer-events-none"
+        className="absolute inset-0 bg-linear-to-r from-accent/20 to-accent/10 opacity-0 pointer-events-none"
         whileHover={{ opacity: 1 }}
         transition={{ duration: 0.3 }}
       />
@@ -209,7 +209,7 @@ const BecomeSponsor = () => {
       </motion.div>
 
       <motion.div
-        className="absolute -bottom-1 left-0 right-0 h-1 bg-gradient-to-r from-accent to-accent/50 pointer-events-none"
+        className="absolute -bottom-1 left-0 right-0 h-1 bg-linear-to-r from-accent to-accent/50 pointer-events-none"
         initial={{ scaleX: 0 }}
         whileHover={{ scaleX: 1 }}
         transition={{ duration: 0.3 }}
@@ -245,7 +245,7 @@ const GetStarted = () => {
       >
         <motion.div className="absolute inset-0 bg-primary text-primary-foreground rounded-lg" />
         <motion.span
-          className="relative z-[2] text-nowrap"
+          className="relative z-2 text-nowrap"
           variants={textVariants}
           animate={controls}
           initial="initial"
@@ -258,7 +258,7 @@ const GetStarted = () => {
           animate={controls}
           variants={variants}
           transition={{ duration: 0.3 }}
-          className="bg-accent absolute inset-0 z-[1] rounded-md"
+          className="bg-accent absolute inset-0 z-1 rounded-md"
         />
       </motion.button>
     </Link>
