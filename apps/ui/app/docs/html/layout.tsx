@@ -5,8 +5,6 @@ import FlyonuiScript from "./FlyonuiScript";
 import { Inter, Plus_Jakarta_Sans, DM_Sans, Outfit, Fredoka } from "next/font/google";
 import localFont from "next/font/local";
 
-import "@/styles/flyoui.css";
-
 // Google Fonts
 const inter = Inter({
   subsets: ["latin"],
@@ -82,6 +80,8 @@ export default function HtmlDocsLayout({
 }) {
   const fontClasses = `${inter.variable} ${plusJakarta.variable} ${dmSans.variable} ${outfit.variable} ${avenir.variable} ${pangram.variable} ${fredoka.variable}`;
   
+  // Change font-family here to use different font:
+  // var(--font-inter) | var(--font-jakarta) | var(--font-dm) | var(--font-outfit) | var(--font-avenir) | var(--font-pangram)
   // Change font-family here to use different font:
   // var(--font-inter) | var(--font-jakarta) | var(--font-dm) | var(--font-outfit) | var(--font-avenir) | var(--font-pangram)
   const activeFont = "var(--font-fredoka)";

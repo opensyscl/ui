@@ -1,5 +1,7 @@
 
-
+.btn-camila {
+  color:red;
+}
 .btn {
 
   @apply inline-flex h-10 shrink-0 cursor-pointer flex-nowrap items-center justify-center gap-2 text-center align-middle  font-medium no-underline select-none motion-reduce:transition-none;
